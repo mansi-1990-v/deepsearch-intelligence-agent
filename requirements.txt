@@ -1,0 +1,7 @@
+supabase
+openai
+firecrawl-py
+python-dotenv
+pydantic
+langchain-openai
+langgraph
